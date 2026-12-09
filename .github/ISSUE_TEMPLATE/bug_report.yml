@@ -1,0 +1,75 @@
+name: Bug report
+description: Something does not work the way it should
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. The more of this you fill in, the faster it gets fixed.
+        For anything that does nothing at all, please attach the last 50 lines of
+        `MelonLoader\Latest.log` from the game folder.
+
+  - type: input
+    id: game-version
+    attributes:
+      label: Game version
+      description: Shown in the main menu, or the build number from Steam
+      placeholder: "e.g. 2.45"
+    validations:
+      required: true
+
+  - type: input
+    id: melon
+    attributes:
+      label: MelonLoader version
+      placeholder: "e.g. 0.7.3"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: connection
+    attributes:
+      label: Controller connection
+      options:
+        - USB
+        - Bluetooth
+        - Not sure
+    validations:
+      required: true
+
+  - type: dropdown
+    id: steam-input
+    attributes:
+      label: Steam Input for this game
+      options:
+        - Disabled
+        - Enabled
+        - Not sure
+    validations:
+      required: true
+
+  - type: textarea
+    id: what-happens
+    attributes:
+      label: What happens
+      description: Which effect misbehaves, and what it feels like instead
+      placeholder: "e.g. bow has no resistance while drawing, but the release kick works"
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: false
+
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: Paste `MelonLoader\Latest.log`, or the lines containing `DualSenseTLD`
+      render: text
+    validations:
+      required: false

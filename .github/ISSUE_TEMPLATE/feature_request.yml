@@ -1,0 +1,34 @@
+name: Effect idea
+description: Suggest a new haptic or trigger effect
+title: "[Idea] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ideas are welcome. Best ones describe a moment in the game and what it should
+        feel like, not the implementation.
+
+  - type: textarea
+    id: moment
+    attributes:
+      label: The moment in game
+      placeholder: "e.g. stepping onto thin ice and hearing it crack"
+    validations:
+      required: true
+
+  - type: textarea
+    id: feel
+    attributes:
+      label: What should it feel like
+      description: Which motor, how strong, does it pulse, does a trigger resist
+    validations:
+      required: true
+
+  - type: input
+    id: trigger
+    attributes:
+      label: Involving a trigger?
+      placeholder: "e.g. L2 gets a soft wall, or no"
+    validations:
+      required: false
