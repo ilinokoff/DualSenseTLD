@@ -1,21 +1,44 @@
-MIT License
+Copyright (c) 2026 ilinokoff. All rights reserved.
 
-Copyright (c) 2026 DualSense TLD contributors
+DualSense TLD — The Long Dark DualSense mod
+https://github.com/ilinokoff/DualSenseTLD
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+PERMITTED
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+You may:
+ 1. Download this mod and use it for personal, non-commercial play.
+ 2. Share a link to the official repository or release page.
+ 3. Mention, review, stream or showcase the mod, with credit.
+ 4. Include the mod, unmodified, inside a freely distributed mod pack or
+    collection, provided this license file stays intact and no fee is charged.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+NOT PERMITTED
+
+Without prior written permission from the copyright holder, you may NOT:
+ 1. Copy, reuse, adapt or redistribute the source code, in whole or in part,
+    in another project, including your own mod.
+ 2. Publish modified versions, forks or ports of this mod.
+ 3. Sell, rent, license or otherwise charge for the mod or for access to it,
+    including behind paywalls, Patreon tiers or donation-gated downloads.
+ 4. Bundle the mod into a paid product or a package whose sale includes it.
+ 5. Remove or alter this notice, the author name, or the links above.
+
+NO WARRANTY
+
+THE MOD IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHOR BE LIABLE
+FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE USE OF THE MOD.
+
+THIRD PARTIES
+
+The Long Dark and all related assets are property of Hinterland Studio Inc.
+This mod is unofficial, is not affiliated with or endorsed by Hinterland, and
+contains no assets from the game.
+
+----------------------------------------------------------------------------
+
+Кратко по-русски: мод можно бесплатно скачать и играть, можно давать ссылку
+на официальный репозиторий и упоминать его в обзорах с указанием автора.
+Нельзя брать код в свои проекты, публиковать изменённые версии, продавать мод
+или закрывать его платным доступом. Все права принадлежат автору.

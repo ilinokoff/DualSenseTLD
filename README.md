@@ -1,6 +1,7 @@
 # DualSense TLD
 
 [![Download](https://img.shields.io/badge/download-latest%20release-2ea44f)](https://github.com/ilinokoff/DualSenseTLD/releases/latest)
+[![License](https://img.shields.io/badge/license-all%20rights%20reserved-lightgrey)](LICENSE)
 [![Support](https://img.shields.io/badge/support-donate-ff69b4)](https://donatex.gg/donate/ilinokoff)
 
 Adaptive triggers and full haptics for **The Long Dark** on PlayStation 5 `DualSense`,
@@ -80,6 +81,13 @@ The mod is free and will stay free. If it made your playthrough better, you can
 [buy me a coffee](https://donatex.gg/donate/ilinokoff). It keeps development going:
 new effects, fixes after game updates, and testing on more hardware.
 
+## License
+
+All rights reserved. You may download and play for free, share a link to this repository,
+and mention the mod in reviews or videos with credit. You may not reuse the source code in
+another project, publish modified versions, or sell the mod or put it behind a paywall.
+Full terms in [LICENSE](LICENSE).
+
 ---
 
 # DualSense TLD (RU)
@@ -143,3 +151,10 @@ new effects, fixes after game updates, and testing on more hardware.
 Мод бесплатный и таким останется. Если с ним играть стало приятнее, можно
 [скинуть на кофе](https://donatex.gg/donate/ilinokoff). Это идёт на новые эффекты,
 починку после обновлений игры и тесты на другом железе.
+
+## Лицензия
+
+Все права защищены. Скачивать и играть можно бесплатно, давать ссылку на репозиторий
+и упоминать мод в обзорах с указанием автора—тоже. Нельзя брать код в свои проекты,
+публиковать изменённые версии, продавать мод или закрывать его платным доступом.
+Полные условия в файле [LICENSE](LICENSE).
